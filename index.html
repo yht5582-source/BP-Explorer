@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>血壓多少才算高？｜從 Framingham 到 PREVENT</title>
+<style>
+:root{--ink:#142f3e;--red:#b63f2e;--tan:#f6efe3;--paper:#fffcf6;--rule:#dcd8cd;--sub:#51646c;--teal:#14685e;--serif:"Songti TC","Noto Serif TC","Source Han Serif TC","PMingLiU",serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.82 -apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:.018em}button,input,select{font:inherit;color:inherit}button,a,.case,summary{cursor:pointer;touch-action:manipulation}button,select,input{border:1px solid #bdc5c3;background:var(--paper);border-radius:8px;padding:8px 16px;min-height:44px}button:hover,summary:hover,a:hover{color:var(--red)}button:disabled{opacity:.38;cursor:default}a{color:var(--teal);text-underline-offset:4px}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #278eac;outline-offset:3px}h1,h2,h3,p,figure{margin:0}h1,h2,h3{line-height:1.42;text-wrap:balance}h1,h2{font-family:var(--serif);font-weight:800}h2{font-size:clamp(27px,3.1vw,39px)}h3{font-size:23px}p+p{margin-top:15px}.wrap{width:min(1120px,91%);margin:auto}header{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--rule);z-index:5}.top,.row,.brand,nav,.controls{display:flex;align-items:center;gap:15px}.top,.row{justify-content:space-between}.top{min-height:70px}.brand{font-weight:800;color:var(--ink);gap:10px;font-size:19px}.brand svg{width:38px}.top a,.cta{text-decoration:none}nav{gap:clamp(14px,2.5vw,36px);font-size:15px;font-weight:600}nav a{color:var(--ink);padding:9px 0}nav a.active{color:var(--red);box-shadow:0 2px var(--red)}.print{font-size:14px;padding:4px 13px;min-height:38px}.hero{background:var(--tan);border-bottom:1px solid var(--rule);overflow:hidden}.hero .wrap{display:grid;grid-template-columns:1.17fr 1fr;align-items:center;padding:48px 0 50px;gap:12px}.eyebrow,.cap,.kicker{color:var(--red);font-size:14px;font-weight:750;letter-spacing:.09em}.eyebrow{display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:30px;height:2px;background:var(--red)}h1{font-size:clamp(42px,5.35vw,68px);letter-spacing:-.045em;margin:13px 0 16px;line-height:1.25}.hero p{max-width:29em;line-height:1.9;font-size:clamp(17px,1.6vw,20px)}.hero b{color:var(--red);white-space:nowrap}.controls{flex-wrap:wrap;gap:12px}.hero .controls{margin-top:28px}.cta,.dark{background:var(--ink);color:white;border:1px solid var(--ink);display:inline-flex;align-items:center;justify-content:center;gap:20px;font-weight:650;padding:11px 22px;border-radius:8px}.cta:hover,.dark:hover{background:#255268;color:#fff}.cta.alt{background:transparent;color:var(--ink);border-color:#879495}.cta.alt:hover{background:#fffaed}.plate{width:100%;display:block}.block{padding:54px 0 60px;border-bottom:1px solid var(--rule)}.intro{color:var(--sub);margin:12px 0 22px;max-width:51em}.kicker{font-size:13px;margin-bottom:5px}.modes{display:flex;flex-shrink:0;border:1px solid var(--rule);border-radius:10px;padding:4px;background:#efece3}.modes button{font-size:15px;background:transparent;border:0;padding:5px 14px;min-height:38px}.modes [aria-pressed=true]{color:white;background:var(--ink)}.track{display:flex;overflow:auto;margin:25px 0 20px;scrollbar-width:thin;scrollbar-color:#bfb6a4 transparent}.track button{flex:1 0 76px;position:relative;font-size:16px;font-weight:650;padding:0 5px 21px;border:0;background:transparent;border-radius:0}.track button:before,.track button:after{content:"";position:absolute;bottom:9px;left:0;width:100%;height:2px;background:#c3cbc6}.track button:after{left:50%;transform:translateX(-50%);bottom:5px;width:10px;height:10px;border-radius:50%;background:#758788;box-shadow:0 0 0 4px var(--paper)}.track [aria-pressed=true]{color:var(--red)}.track [aria-pressed=true]:after{background:var(--red);box-shadow:0 0 0 4px #f5d6c7}.event{display:grid;grid-template-columns:29% 1fr;overflow:hidden;background:white;border:1px solid var(--rule);border-radius:14px}.event+.event{margin-top:18px}.stamp{background:var(--ink);color:white;padding:30px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}.date{font:normal clamp(48px,6vw,76px)/1.1 Georgia,serif;color:#ffddac}.stamp small{color:#ecf4f4;font-size:15px}.metric{margin-top:24px;border-top:1px solid #56717a;padding-top:14px;width:100%;font-size:20px;font-weight:700}.story{padding:30px clamp(22px,3vw,44px)}.story h3{margin-bottom:16px}.story a{display:inline-block;margin-top:18px;font-size:14px}.pager{margin-top:16px}.small,small{font-size:14px;color:var(--sub);line-height:1.75}.bars{padding:15px;background:var(--tan);margin-top:19px;border-radius:8px}.bar{display:grid;grid-template-columns:62px 1fr 48px;align-items:center;gap:8px;font-size:15px}.bar i{height:12px;border-radius:2px;background:#9b5843}.bar+.bar i{background:var(--teal)}.box{background:white;border:1px solid var(--rule);border-radius:14px;padding:clamp(18px,2.4vw,30px)}.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}.case{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:9px;font-size:16px;padding:20px}.case strong{font-size:20px}.case[aria-pressed=true]{border-color:var(--teal);background:#e4f2eb;box-shadow:inset 0 0 0 1px var(--teal)}.case em{font-style:normal;font-size:14px;color:var(--teal);font-weight:700}.case[aria-pressed=true] em:after{content:"　✓ 已選擇"}.caseanswer{border-left:4px solid var(--teal);padding:4px 0 4px 22px;margin-top:26px}.caseanswer p{margin:9px 0}.caseanswer a{font-size:15px}.lab{background:#edf1eb}.labgrid{display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:start}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:15px}.fields label,.full{display:block;font-weight:650;font-size:16px}.fields input,select{width:100%;font-size:18px;display:block;margin-top:6px;padding:9px;min-width:0}.fields input{font-size:22px;background:#fffcf6;font-weight:600}select{font-size:16px}fieldset{padding:0;border:0;margin:16px 0}legend{font-size:15px;font-weight:650;padding:0}fieldset label{display:flex;align-items:center;font-size:16px;gap:9px;padding:6px 0}input[type=checkbox]{width:20px;height:20px;min-height:auto;accent-color:var(--teal);flex:none;margin:0}.result{border-top:5px solid var(--teal)}.result.warn{border-top-color:var(--red)}.result.warn h3{color:var(--red)}.result p{margin-top:10px}.readout{font:normal 48px/1.4 Georgia,serif}.readout small{font:15px sans-serif}#range{margin:20px 0 12px}.band{display:grid;grid-template-columns:1fr 1.25fr;gap:5px;border-bottom:1px solid var(--rule);padding:8px 10px;font-size:15px}.band.sel{background:#f9e5ce;color:#713a16;font-weight:750;border-left:4px solid var(--red)}.band.sel span:first-child:before{content:"✓ "}.note{color:var(--sub);font-size:15px;margin-top:17px}.emergency{margin-top:14px;color:#853927;font-size:15px}details{padding:15px 0;border-bottom:1px solid var(--rule)}summary{font-weight:650}details p,details ol{margin-top:12px}.qcard{margin-top:20px}.answers{display:grid;gap:10px;margin:17px 0}.answers button{text-align:left}.answers .right{background:#d9efe5;border-color:var(--teal);color:#165448}.answers .wrong{background:#f9e1d7;border-color:var(--red);color:#903421}.answers button:disabled{opacity:1}.closing{padding:28px 0 0;max-width:48em}.closing strong{font-family:var(--serif);font-size:22px}.closing p{margin-top:14px}footer{padding:26px 0;font-size:14px}ol{padding-left:1.5em}li{margin-bottom:7px}[hidden]{display:none!important}
+@media(max-width:850px){.top{gap:8px}.print{display:none}.hero .wrap{grid-template-columns:1.25fr 1fr;padding:35px 0}.hero .controls{gap:8px}.cta{font-size:15px;padding:10px 14px;gap:9px}.cases{gap:8px}.case{padding:14px}.event{grid-template-columns:26% 1fr}.stamp{padding:21px}.labgrid{grid-template-columns:1fr 1fr;gap:13px}.fields{gap:8px}.brand{font-size:16px}}
+@media(max-width:700px){html{scroll-padding-top:62px}body{font-size:16px}.wrap{width:90%}.top{min-height:54px}.brand{font-size:0;gap:0}.brand svg{width:32px}nav{gap:0;font-size:14px;justify-content:space-between;flex:1;margin-left:5px}nav a{white-space:nowrap}.hero .wrap{grid-template-columns:1fr;gap:16px;padding:32px 0 18px}h1{font-size:clamp(34px,9.8vw,52px);margin:12px 0}.hero .controls{margin-top:20px}.plate{max-height:212px;margin:auto}.row.title{align-items:flex-start;flex-direction:column;gap:15px}.block{padding:36px 0}.track{margin:21px 0 14px}.track button{flex-basis:66px}.event,.cases,.labgrid{grid-template-columns:1fr}.stamp{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:5px 16px;padding:14px 18px}.stamp .date{grid-row:1/3;font-size:40px}.stamp .metric{margin:0;font-size:16px;border:0;padding:0}.stamp small{font-size:13px}.story{padding:20px}.story h3,h3{font-size:20px}.case{gap:3px}.case strong{font-size:18px}.note,.small{font-size:14px}.caseanswer{padding-left:15px}.labgrid{gap:16px}.pager button{padding:7px 12px;font-size:15px}.band{font-size:14px;padding:7px 3px}.fields label{font-size:15px}.fields input{font-size:19px}.eyebrow{font-size:12px}.intro{margin-bottom:15px}.readout{font-size:43px}}
+@media(max-width:370px){nav{font-size:13px}.brand svg{width:23px}.cta{padding:10px}.row{gap:6px}.box{padding:15px}.bar{grid-template-columns:55px 1fr 42px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{background:white;font-size:11pt;line-height:1.6}header,.controls,.modes,.track,.pager,.plate,.caseanswer a,#quiz,form,footer{display:none!important}.hero .wrap,.labgrid{display:block}.hero,.lab,.stamp,.case{background:white!important;color:black!important}.stamp small,.date{color:var(--ink)}.event{grid-template-columns:24% 1fr;break-inside:avoid}.wrap{width:100%}.block,.hero .wrap{padding:15px 0}.story,.stamp{padding:12px}.date{font-size:36px}.metric{margin-top:10px;font-size:13px}h1{font-size:32px}h2{font-size:23px}.case{break-inside:avoid}a{color:black}#lab{break-before:page}.stamp{display:block}.stamp small,.stamp .date{display:block}.box{break-inside:avoid}.printcase{display:block!important}.caseanswer{display:none}}
+</style></head>
+<body id="top"><header><div class="wrap top">
+<a class="brand" href="#top" aria-label="血壓筆記，回到頁首"><svg viewBox="0 0 44 40" aria-hidden="true"><path d="M21 36C15 30 2 22 2 12A10 10 0 0 1 21 8A10 10 0 0 1 40 12C40 22 28 31 21 36" fill="#b63f2e"/><path d="M2 18H13L16 12L21 26L26 14L29 18H41" stroke="white" fill="none" stroke-width="2.3"/></svg>血壓筆記</a>
+<nav aria-label="章節"><a href="#timeline">歷史沿革</a><a href="#cases">門診案例</a><a href="#lab">血壓判讀</a><a href="#quiz">小測驗</a><a href="#refs">文獻</a></nav>
+<button class="print" id="print">列印全文</button></div></header>
+<main><section class="hero"><div class="wrap"><div>
+<div class="eyebrow">1948 — 2025　美國高血壓指引的演變</div>
+<h1>血壓多少才算高？</h1>
+<p>「醫師，我的血壓是 <b>135/85 mmHg</b>，需要吃藥嗎？」</p>
+<p>從麻州小鎮的長期追蹤研究，到今天的心腎代謝風險評估，看看這個問題的答案如何改變。</p>
+<div class="controls"><a class="cta" href="#timeline">從 1948 年讀起 <span>↓</span></a><a class="cta alt" href="#lab">判讀血壓 <span>→</span></a></div></div>
+<svg class="plate" viewBox="0 0 495 358" role="img" aria-label="指針式血壓計、壓脈帶和打氣球的示意圖">
+<defs><pattern id="graph" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 22V0H22" stroke="#be9a7a" opacity=".42" fill="none"/></pattern><pattern id="cloth" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V5" stroke="#6a8a92" stroke-width="1.7"/></pattern><linearGradient id="metal" x2=".75" y2="1"><stop stop-color="#fff9df"/><stop offset=".55" stop-color="#9aafa9"/><stop offset=".8" stop-color="#fff9df"/><stop offset="1" stop-color="#839493"/></linearGradient></defs>
+<circle cx="250" cy="175" r="163" fill="#eed7bb"/><rect x="8" y="14" width="481" height="330" fill="url(#graph)"/>
+<g stroke="#142f3e" stroke-linejoin="round" stroke-linecap="round">
+<path d="M9 183H49L56 178L64 183H79L88 152L99 212L110 181L119 183H371L396 184L405 164L415 206L424 182H442Q450 166 461 182H485" fill="none" stroke="#bd4935" stroke-width="2.6"/>
+<g transform="rotate(-17 166 160)" stroke-width="3.4">
+<path fill="#547380" d="M55 86Q57 63 78 63H229Q252 62 263 92V229H72Q55 228 55 213Z"/><path fill="url(#cloth)" d="M55 86Q55 63 78 63H229Q252 62 263 92V229H72Q55 228 55 213Z"/>
+<rect x="73" y="74" width="161" height="144" rx="9" stroke-dasharray="4 5" stroke-width="1.5" stroke="#e6e1ca" fill="none"/>
+<path d="M210 63C184 65 178 78 178 99V234H240V72Z" fill="#1c3948"/><rect x="91" y="98" width="72" height="53" rx="3" fill="#f7edd8" stroke-width="2"/>
+<path d="M100 116H154M100 124H129M100 133H146" stroke-width="2"/><path d="M100 186h43m-10-8 10 8-10 8" stroke="#f7edd8"/>
+</g>
+<path d="M163 232C160 340 43 337 63 260C73 220 128 260 201 305S354 345 382 300M293 241C293 325 212 313 210 246" fill="none" stroke-width="10"/>
+<path d="M161 232C158 340 41 334 61 259M290 241C290 319 214 310 212 246" stroke="#627982" stroke-width="2" fill="none"/>
+<rect x="275" y="218" width="36" height="40" rx="5" fill="url(#metal)" stroke-width="4"/>
+<g transform="translate(294 137)"><circle r="111" fill="#183748" stroke-width="4"/><circle r="104" fill="url(#metal)" stroke-width="3"/><circle r="96" fill="#fffbeb" stroke-width="3"/><circle r="91" fill="none" stroke-width="1"/>
+<g id="ticks"></g>
+<path d="M-12 27L-27 -65L5 25Z" transform="rotate(10)" fill="#c14732" stroke="#c14732"/><circle r="9" fill="#193746"/><circle r="3" fill="#f6d7a3" stroke="none"/><g stroke="none" text-anchor="middle" fill="#142f3e"><text y="42" font-size="14" font-family="Georgia">mmHg</text><text y="60" font-size="9" letter-spacing="2">PRESSURE</text></g></g>
+<g transform="translate(380 308) rotate(31)" stroke-width="3.5"><rect x="-9" y="-46" width="18" height="47" rx="3" fill="url(#metal)"/><path d="M-14 -32H13M-13 -26H13M-13 -20H13M-8 -12H-20" stroke-width="4"/><rect x="-30" y="-22" width="11" height="20" rx="2" fill="#bd7752"/>
+<path d="M-12 -38C-16 -59 -36 -73 -35 -105C-34 -152 34 -152 35 -105C36 -73 16 -59 12 -38Z" fill="#bd4d37"/><path d="M-19 -72Q-44 -118 -7 -129" fill="none" stroke="#eb9474" stroke-width="5"/><path d="M7 -47Q45 -111 15 -127" fill="none" stroke="#91332b" stroke-width="6"/></g></g></svg>
+</div></section>
+<noscript>請使用可執行 JavaScript 的瀏覽器開啟下載的 HTML，才能閱讀時間軸及操作案例。</noscript>
+<section id="timeline" class="block wrap"><div class="row title"><div><div class="kicker">01　／　醫學史</div><h2>從 Framingham 到 PREVENT</h2></div><div class="modes"><button id="one" aria-pressed="true">逐年探索</button><button id="all" aria-pressed="false">全文閱讀</button></div></div>
+<div class="track" id="years" aria-label="選擇歷史事件"></div><div id="events" aria-live="polite"></div>
+<div class="row pager" id="pager"><button id="prev">← 上一站</button><span class="small" id="count"></span><button id="next">下一站 →</button></div>
+</section>
+<section id="cases" class="block wrap">
+<div class="kicker">02　／　門診案例</div><h2>同樣是 135/85，誰需要開始用藥？</h2>
+<p class="intro">三位男性都還沒服用降壓藥，多次正確測量的平均血壓相同。選擇一位病人，看看病史如何影響 2025 年美國指引的建議。</p>
+<div class="cases" id="cards"></div><div id="answer" class="caseanswer" aria-live="polite"></div>
+<p class="note">以上為模擬案例。第一位病人的低風險為情境設定，未使用個人資料計算。</p>
+</section>
+<section id="lab" class="block lab"><div class="wrap">
+<div class="kicker">03　／　2025 AHA/ACC</div><h2>輸入血壓，看看如何分級</h2>
+<p class="intro">適用於尚未服用降壓藥、病況穩定的非孕成人。請填寫至少兩個場合、每次至少兩次規範量測的平均診間血壓。已用藥、孕期、產後、透析、衰弱或需要長期機構照護者應個別評估。</p>
+<div class="labgrid"><form class="box" id="inputs" autocomplete="off" novalidate>
+<div class="row" style="margin-bottom:16px"><b id="source">自訂情境</b><button type="button" id="reset" class="small">清空重填</button></div>
+<div class="fields">
+<label>收縮壓（高壓）<input type="number" inputmode="decimal" id="sbp" placeholder="mmHg" min="1" step="any" required></label>
+<label>舒張壓（低壓）<input type="number" inputmode="decimal" id="dbp" placeholder="mmHg" min="1" step="any" required></label>
+<label>年齡（歲）<input type="number" inputmode="numeric" id="age" min="18" max="120" placeholder="選填"></label>
+<label>十年風險（%）<input type="number" inputmode="decimal" id="risk" step="any" min="0" max="100" placeholder="未知請留白"></label></div>
+<div class="small">請填 <a href="https://professional.heart.org/en/guidelines-and-statements/prevent-calculator" target="_blank" rel="noopener noreferrer">AHA PREVENT-CVD ↗</a> 的十年整體心血管疾病風險，例 7.5 代表 7.5%。本頁不會自行推算。此美國模型適用於 30–79 歲且無已知心血管疾病者。</div>
+<fieldset><legend>已確診的病史（可複選）</legend>
+<label><input type="checkbox" id="cvd">心血管疾病或曾經中風</label><label><input type="checkbox" id="dm">糖尿病</label><label><input type="checkbox" id="ckd">慢性腎臟病（CKD）</label></fieldset>
+<label for="stage" class="full">生活習慣改善進度</label><select id="stage"><option value="0">尚未完成 3–6 個月</option><option value="1">已完成 3–6 個月，這是追蹤血壓</option></select>
+<p class="small" style="margin-top:16px">修改後自動更新。資料只在此頁使用，重新載入即重設。</p>
+<button type="submit" class="dark" style="width:100%;margin-top:12px">查看判讀結果 ↓</button>
+</form>
+<div><div id="result" class="box result" tabindex="-1"><div class="cap">血壓分級與下一步</div><div aria-live="polite" id="output"></div>
+<div id="range"><div class="band"><span>正常血壓</span><span>&lt;120 且 &lt;80</span></div><div class="band"><span>血壓偏高</span><span>120–129 且 &lt;80</span></div><div class="band"><span>第一期高血壓</span><span>130–139 或 80–89</span></div><div class="band"><span>第二期高血壓</span><span>≥140 或 ≥90</span></div></div>
+<div class="small">單位為 mmHg。分級取收縮壓與舒張壓中較高的一級。表列整數區間，平均值有小數時依原值與各級下限比較。</div></div>
+<p class="emergency">若出現突發胸痛、呼吸困難、單側無力、說話不清或視力突變，請立即撥打台灣 119，勿等待網頁判讀。若單次讀值極高，請勿以多次平均掩蓋異常。</p>
+<details><summary>怎麼量，數字才可靠？</summary><p>使用經驗證的上臂式血壓計及合適的袖帶。量測前 30 分鐘避免抽菸、咖啡因及運動，先排空膀胱，安靜坐 5 分鐘。背部有支撐、雙腳平放、手臂與心臟同高，量測時不說話。間隔至少 1 分鐘再測一次。可和醫師討論以居家或 24 小時動態血壓確認診斷。</p></details>
+<details><summary>診斷、用藥門檻與治療目標有何不同？</summary><p>美國指引以平均收縮壓 ≥130 或舒張壓 ≥80 作為成人高血壓的分界。開始用藥的時機還受病史與風險影響。大多數成人治療後的整體目標是收縮壓 &lt;130 且舒張壓 &lt;80 mmHg，仍須評估耐受性與個人情況。</p></details>
+</div></div>
+<p class="note">本頁供衛教與教學使用，依據美國 2025 年指引整理。台灣臨床應考量在地指引、風險模型的適用性及個別病況。請勿自行開始、停止或增減藥物。</p>
+</div></section>
+<section id="quiz" class="block wrap"><div class="kicker">04　／　讀後練習</div><h2>換你來判斷</h2>
+<div class="qcard box"><div class="row"><span class="cap" id="progress"></span><button class="small" id="retry">重新作答</button></div><h3 style="margin-top:13px" id="question"></h3><div class="answers" id="options"></div>
+<div id="feedback" aria-live="polite"></div><button class="dark" id="advance" style="margin-top:15px" hidden>下一題 →</button></div>
+</section><section class="wrap" aria-label="結語"><div class="closing"><strong>139 和 140 之間，身體發生了什麼變化？</strong>
+<p>血壓從 139 升到 140 mmHg，人體不會在跨過那一刻突然生病。降到 129 mmHg，風險也不會突然消失。血壓與風險都是連續的，指引畫出分界，幫助醫師與病人一起權衡治療的好處與可能的傷害。</p>
+<p>1948 年，Framingham 居民一次次回來接受檢查。將近八十年後，當我們在門診詢問病史、查看腎功能與尿蛋白，仍在追問同一件事。能不能在一個人發生中風或心肌梗塞之前，就知道他需要什麼幫助？</p><p>—— 裕</p></div></section>
+<section class="wrap block" id="refs"><div class="kicker">05　／　延伸閱讀</div><h2>研究與指引原文</h2><p class="note">歷年數字用於說明醫學觀念的演變。判讀區採用 2025 年美國成人高血壓指引。點選下列來源會另開網頁，需連網閱讀。</p><ol id="sources"></ol></section>
+</main><footer class="wrap row"><span>血壓筆記　／　裕</span><a href="#top">回到頁首 ↑</a></footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const refs=[
+['Framingham Heart Study｜研究起源與社區招募','https://www.framinghamheartstudy.org/fhs-about/history/epidemiological-background/'],
+['NHLBI BioLINCC｜原始世代與兩年一次的追蹤','https://biolincc.nhlbi.nih.gov/studies/framcohort/'],
+['Framingham Heart Study｜歷年研究里程碑','https://www.framinghamheartstudy.org/fhs-about/research-milestones/'],
+['JNC 1（1977）｜第一份美國高血壓報告','https://pubmed.ncbi.nlm.nih.gov/576159/'],
+['BMJ（2014）｜歷年 JNC 分類及治療比較，表一','https://www.bmj.com/content/349/bmj.g5432'],
+['SHEP（1991）｜老年單純收縮期高血壓與中風','https://pubmed.ncbi.nlm.nih.gov/2046107/'],
+['JNC 5（1993）｜第五次高血壓報告','https://pubmed.ncbi.nlm.nih.gov/8422206/'],
+['JNC 6（1997）｜依整體風險與共病調整治療','https://doi.org/10.1001/archinte.157.21.2413'],
+['JNC 7（2003）｜高血壓前期與治療目標','https://pubmed.ncbi.nlm.nih.gov/12748199/'],
+['JNC 8 專家小組（2014）｜成人高血壓治療建議','https://doi.org/10.1001/jama.2013.284427'],
+['SPRINT（2015）｜積極與標準收縮壓控制試驗','https://doi.org/10.1056/NEJMoa1511939'],
+['ACC/AHA（2017）｜成人高血壓指引','https://doi.org/10.1161/HYP.0000000000000065'],
+['AHA/ACC（2025）｜成人高血壓多學會指引全文','https://doi.org/10.1161/CIR.0000000000001356'],
+['AHA（2025）｜治療門檻與目標摘要','https://professional.heart.org/en/science-news/2025-high-blood-pressure-guideline/top-things-to-know'],
+['AHA｜PREVENT 心血管風險計算器','https://professional.heart.org/en/guidelines-and-statements/prevent-calculator'],
+['AHA｜極高血壓與緊急症狀','https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/when-to-call-911-for-high-blood-pressure'],
+['AHA｜居家血壓量測方法','https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home'],
+['Medical Sciences（2026）｜歷年治療門檻與目標回顧','https://pmc.ncbi.nlm.nih.gov/articles/PMC13108214/']
+];
+const link=i=>'<a href="'+refs[i][1]+'" target="_blank" rel="noopener noreferrer">'+refs[i][0]+' ↗</a>';
+$('sources').innerHTML=refs.map((x,i)=>'<li>'+link(i)+'</li>').join('');
+for(let i=0;i<=150;i++){
+ const a=-150+i*2, r=a*Math.PI/180;
+ $('ticks').insertAdjacentHTML('beforeend','<path transform="rotate('+a+')" d="M0 -87V-'+(i%10===0?74:i%5===0?78:82)+'" stroke-width="'+(i%10===0?2:1)+'"/>'+(i%10?'':'<text font-size="10" text-anchor="middle" stroke="none" fill="#142f3e" x="'+(63*Math.sin(r))+'" y="'+(3-63*Math.cos(r))+'">'+(i*2)+'</text>'));
+}
+const historyData=[
+[1948,'Framingham Heart Study','5,209 位居民','一個小鎮，開始了數十年的追蹤',
+'1948 年 9 月 29 日，美國麻州 Framingham 小鎮迎來研究的第一次檢查。當時，要讓健康的居民願意一再回診並不容易。研究團隊組織了六個委員會，還請居民熟識的人親自邀請他們參與。',
+'計畫於 1949 年移交美國國家心臟研究所。1948 至 1952 年，原始世代共招募 5,209 人。研究人員原則上每兩年檢查一次，記錄血壓、血脂、體重與生活習慣，再追蹤誰發生心肌梗塞、中風或心臟衰竭。',0],
+[1961,'Framingham 研究','危險因子','能不能在心肌梗塞發生前就看出風險？',
+'Framingham 團隊把「危險因子」（risk factor）的概念引入心血管研究。隨著追蹤時間拉長，血壓、膽固醇、抽菸與糖尿病等因素和日後心血管疾病的關聯逐漸清楚。',
+'觀察研究能幫忙找出誰比較容易發病。至於降低血壓到底能預防多少次中風，就得把接受治療與對照的人分組比較，這是隨機試驗要回答的問題。',2],
+[1977,'JNC 1','舒張壓 ≥105','當時醫師最關心的是低壓',
+'美國第一份 JNC 高血壓報告主要依舒張壓決定是否用藥。舒張壓持續達 105 mmHg 以上時，原則上建議藥物治療。介於 90 至 104 mmHg，則要看其他危險因子及器官損傷。',
+'假設兩位病人的血壓分別是 150/105 與 170/80 mmHg，當時第一位有明確的用藥依據。第二位的高壓更高，但低壓正常，該如何治療？後來的研究才逐漸回答這個問題。',3],
+[1980,'JNC 2','依舒張壓分級','輕度高血壓也需要追蹤',
+'第二份報告仍以舒張壓為主。90–104 mmHg、105–114 mmHg、115 mmHg 以上分別歸為輕度、中度及重度。',
+'對於沒有其他併發症的輕度高血壓，醫師會討論如何改善生活習慣，再追蹤血壓。這些是當年的分類，不適用於今天的自我判讀。',17],
+[1984,'JNC 3','收縮壓納入分類','只有高壓升高，該怎麼看？',
+'如果一個人的血壓是 152/82 mmHg，當時會被歸為「邊緣性單純收縮期高血壓」。這個名稱適用於收縮壓 140–159、舒張壓低於 90 mmHg 的人。',
+'收縮壓開始在分類中占有一席之地，但在這個範圍尚未普遍建議藥物治療。',4],
+[1988,'JNC 4','減鹽、體重與飲酒','血管老化，升高的血壓還要治療嗎？',
+'第四份報告仍保留邊緣性單純收縮期高血壓的分類。控制體重、減少鈉攝取及限制飲酒，逐漸成為治療的重要部分。',
+'老年人的動脈彈性下降，高壓可能升高，低壓卻維持正常甚至下降。把高壓降下來能否減少中風？三年後，SHEP 公布了結果。',4],
+[1991,'SHEP 隨機試驗','中風相對減少 36%','治療老年人的單純收縮期高血壓',
+'試驗納入 4,736 位年滿 60 歲、收縮壓 160–219 且舒張壓低於 90 mmHg 的人，隨機分配接受降壓治療或安慰劑。',
+'五年中風發生率從 8.2% 降至 5.2%，絕對差為 3 個百分點。換算成每 1,000 位條件相近的長者，治療五年約可少 30 人中風。這項結果不能直接套用到血壓只有 135/85 的人。',5],
+[1993,'JNC 5','140/90 mmHg','高壓與低壓共同決定分級',
+'還記得 152/82 mmHg 的例子嗎？到了 1993 年，即使低壓只有 82，高壓已經落在第一期高血壓範圍。',
+'第一期的範圍為收縮壓 140–159 或舒張壓 90–99 mmHg。兩個數字落在不同級別時，依較高的級別判定。一般治療目標是低於 140/90 mmHg。',6],
+[1997,'JNC 6','關注蛋白尿','腎臟病患者有了更嚴格的目標',
+'當時糖尿病及腎功能不全患者的目標是低於 130/85 mmHg。對每日蛋白尿超過 1 公克者，當時甚至提出低於 125/75 mmHg 的目標。',
+'這些歷史數字讓我們看見，醫師很早就開始依器官損傷與其他危險因子調整治療。今日腎臟病患者的治療仍要另外考慮量測方式、腎功能與耐受性。',7],
+[2003,'JNC 7','高血壓前期','135/85 有了新的名稱',
+'收縮壓 120–139 或舒張壓 80–89 mmHg，且未達高血壓範圍，當年被稱為高血壓前期。這提醒大家可以提早調整飲食、運動及體重。',
+'JNC 7 特別強調 50 歲以後收縮壓的重要性。一般患者的治療目標為低於 140/90，糖尿病或慢性腎臟病患者則為低於 130/80 mmHg。',8],
+[2014,'JNC 8 專家小組','部分長者 <150/90','血壓控制目標也曾放寬',
+'當時專家小組建議，年滿 60 歲且沒有糖尿病或慢性腎臟病者，治療目標可放寬到低於 150/90 mmHg。糖尿病或慢性腎臟病患者則以低於 140/90 mmHg 為目標。',
+'已經控制在 140 mmHg 以下且耐受良好的長者，不需要為了新目標而刻意減藥。當時的爭論在於，進一步降低血壓還能帶來多大的好處？',9],
+[2015,'SPRINT 隨機試驗','主要事件相對減少 25%','更積極降壓，有哪些好處與代價？',
+'9,361 位心血管高風險成人被隨機分為兩組，收縮壓目標分別低於 120 與 140 mmHg。試驗排除糖尿病和曾中風者。一年後兩組的平均收縮壓分別為 121.4 與 136.2 mmHg。',
+'2015 年初次報告顯示，積極治療組主要心血管複合事件的風險約低 25%，全因死亡風險約低 27%。但低血壓、暈厥、電解質異常及急性腎損傷也較多。判讀時要注意試驗族群及規範量測方式。',10],
+[2017,'ACC/AHA','130/80 mmHg','同樣的 135/85，改列第一期高血壓',
+'美國指引把診斷門檻降至收縮壓 130 或舒張壓 80 mmHg。昨天屬於高血壓前期的 135/85，今天成了第一期高血壓。改變的是分類，病人的身體並沒有在一夜之間改變。',
+'是否立刻用藥，還要看病史與預估風險。當時主要使用 PCE 評估十年動脈粥狀硬化心血管疾病風險，10% 是重要的用藥決策門檻。',11],
+[2025,'AHA/ACC 多學會指引','PREVENT-CVD ≥7.5%','把腎功能與心衰竭納入考量',
+'診斷門檻維持 130/80 mmHg。大多數成人治療後的整體目標為低於 130/80 mmHg。心血管高風險且可耐受者，可與醫師討論是否進一步將收縮壓降至 120 mmHg 以下。',
+'新版使用 PREVENT-CVD 估算十年整體心血管疾病風險，納入腎絲球過濾率，也考慮心衰竭。可選填尿白蛋白肌酸酐比值與糖化血色素。模型預測的疾病不同，7.5% 不能和舊版的 10% 直接相減比較。',12]
+];
+const bars='<figure class="bars"><figcaption class="small">SHEP｜五年內發生中風的比例（刻度 0–10%）</figcaption><div class="bar">安慰劑<i style="width:82%"></i>8.2%</div><div class="bar">治療組<i style="width:52%"></i>5.2%</div></figure>';
+let idx=0,full=false;
+function eventHTML([year,tag,metric,title,p1,p2,ref]){
+ return '<article class="event"><div class="stamp"><span class="date">'+year+'</span><small>'+tag+'</small><div class="metric">'+metric+'</div></div><div class="story"><h3>'+title+'</h3><p>'+p1+'</p><p>'+p2+'</p>'+(year===1991?bars:'')+link(ref)+'</div></article>';
+}
+const press=(el,yes)=>el.setAttribute('aria-pressed',String(yes));
+historyData.forEach(([y],i)=>{let b=document.createElement('button');b.textContent=y;b.onclick=()=>go(i);$('years').append(b)});
+function go(i,mode=false){
+ idx=i;full=mode;
+ $('years').hidden=$('pager').hidden=full;
+ press($('all'),full);press($('one'),!full);
+ $('events').innerHTML=(full?historyData:[historyData[idx]]).map(eventHTML).join('');
+ $('count').textContent=(idx+1)+' / '+historyData.length;
+ $('prev').disabled=!idx;$('next').disabled=idx===historyData.length-1;
+ let rail=$('years');Array.from(rail.children).forEach((b,j)=>press(b,j===idx));
+ if(!full){const b=rail.children[idx];rail.scrollLeft+=b.getBoundingClientRect().left-rail.getBoundingClientRect().left-(rail.clientWidth-b.offsetWidth)/2;}
+}
+$('prev').onclick=()=>go(idx-1);$('next').onclick=()=>go(idx+1);$('all').onclick=()=>go(idx,true);$('one').onclick=()=>go(idx);go(0);
+let preprint=false;window.addEventListener('beforeprint',()=>{preprint=full;go(idx,true)});window.addEventListener('afterprint',()=>go(idx,preprint));$('print').onclick=()=>window.print();
+const scenarios=[
+[35,'沒有慢性病','不抽菸，血脂正常，假設十年風險為 2%。','先改善生活習慣，3–6 個月後複評','第一期高血壓，沒有已知高風險病史，十年風險低於 7.5%。先減鹽、規律活動並維持健康體重。若追蹤平均血壓仍達 130/80 mmHg 門檻，指引建議開始用藥。',false,false,false,'2'],
+[58,'糖尿病與白蛋白尿','糖尿病 10 年，腎功能尚可，已確認持續性白蛋白尿符合 CKD。','現在就和醫師討論開始藥物治療','雖然同樣是第一期高血壓，糖尿病或慢性腎臟病任一項已足以支持開始藥物治療，同時改善生活習慣。腎絲球過濾率正常，也可能有持續的腎臟損傷。',false,true,true,''],
+[72,'中風病史與腎臟病','慢性腎臟病第三期，5 年前曾發生缺血性中風。','預防再次中風，評估用藥與耐受性','病況穩定的中風患者屬於次級預防，無須用初級預防模型重新判斷風險。指引建議開始藥物治療，並留意姿勢性低血壓、腎功能與電解質。',true,false,true,'']
+];
+scenarios.forEach(([age,name,text,title,why],i)=>{
+ const b=document.createElement('button');b.className='case box';b.innerHTML='<em>案例 0'+(i+1)+'　／　'+age+' 歲</em><strong>'+name+'</strong><span>'+text+'</span><span style="display:none" class="printcase">'+title+'。'+why+'</span>';b.onclick=()=>choose(i);$('cards').append(b);
+});
+function choose(i){
+ Array.from($('cards').children).forEach((b,j)=>press(b,i===j));
+ const sc=scenarios[i];$('answer').innerHTML='<h3>'+sc[3]+'</h3><p>'+sc[4]+'</p><a id="loadcase" href="#lab">將這位病人的資料帶入判讀區 ↓</a>';
+ $('loadcase').onclick=()=>loadCase(i);
+}
+function loadCase(i){
+ const [a,,,,,c,d,k,r]=scenarios[i];$('age').value=a;$('sbp').value=135;$('dbp').value=85;$('cvd').checked=c;$('dm').checked=d;$('ckd').checked=k;$('risk').value=r;$('stage').value='0';$('source').textContent='案例 0'+(i+1)+' · '+a+' 歲';update();
+}
+function evaluateBP(s,d,a,r,c,dm,k,done){
+ const msg=(grade,title,body,warning=false)=>({grade,title,body,warning});
+ const invalid=t=>msg(-1,'請確認輸入',t,true);
+ if(!(s>0&&d>0&&Number.isFinite(s)&&Number.isFinite(d))||s<=d)return invalid('請填入正數，收縮壓應高於舒張壓。');
+ if(s>=180||d>=120)return msg(-1,'血壓極高，請優先確認安全','若合併胸痛、呼吸困難、突發無力、說話困難或視力改變，立即撥 119。若無症狀，安靜至少 1 分鐘後重測，仍極高請立即聯絡醫療人員。請勿自行加藥。',true);
+ if(a!==null&&(!Number.isInteger(a)||a<18||a>120))return invalid('只適用於成人，請核對年齡。');
+ if(s<90||d<60)return msg(-1,'高壓或低壓偏低，需個別評估','請確認量測方式、休息後重測並記錄症狀。若反覆偏低、兩者差距大或出現頭暈，請聯絡醫療人員。若昏厥或合併急症，請撥 119。',true);
+ if(s>=140||d>=90)return msg(3,'第二期高血壓','若已確認是持續性高血壓，建議儘早就醫討論開始藥物治療，同時改善生活習慣。此時不必等待十年風險推估。',true);
+ if(s<130&&d<80)return s<120?msg(0,'正常血壓','兩個數字都在正常範圍。維持健康生活習慣，定期追蹤。'):msg(1,'血壓偏高','目前未達第一期門檻。建議減少鈉攝取、規律運動、維持合適體重並追蹤血壓。');
+ const high=[c?'心血管疾病或中風病史':'',dm?'糖尿病':'',k?'慢性腎臟病':''].filter(Boolean);
+ const first=t=>msg(2,'第一期高血壓',t);
+ const treat='建議與醫師討論開始降壓藥物治療，同時改善生活習慣。';
+ if(high.length)return first('合併'+high.join('、')+'，無需等待 PREVENT-CVD 推估。'+treat);
+ if(a===null)return first('請填入年齡，確認是否適用 PREVENT-CVD。單憑這組血壓，無法決定何時用藥。');
+ if(a<30||a>79)return first('年齡超出 PREVENT 十年風險適用範圍，不套用 7.5% 門檻。請與醫師依病史、年齡與耐受性個別評估。');
+ if(r===null)return first('十年風險尚未提供，不能當作低風險。請確認病史，並請醫療人員評估 PREVENT-CVD。若達 7.5%，建議討論開始用藥。');
+ if(!Number.isFinite(r)||r<0||r>100)return invalid('十年風險請填 0 到 100 的百分比，未知請留白。');
+ if(r>=7.5)return first('十年整體心血管風險為 '+r+'%，已達 7.5% 門檻。'+treat);
+ return first(done?'已改善生活習慣 3–6 個月，但平均血壓仍達高血壓門檻。'+treat:'十年風險為 '+r+'%，低於 7.5%，且未勾選高風險病史。先改善生活習慣 3–6 個月。若平均收縮壓仍 ≥130 或舒張壓仍 ≥80 mmHg，建議與醫師討論開始用藥。');
+}
+function update(){
+ const num=id=>$(id).validity.badInput?NaN:$(id).value===''?null:Number($(id).value);
+ const s=num('sbp'),d=num('dbp'),a=num('age'),c=$('cvd').checked,dm=$('dm').checked,k=$('ckd').checked;
+ $('risk').disabled=c||dm||k||(a!==null&&(a<30||a>79));
+ const t=evaluateBP(s,d,a,num('risk'),c,dm,k,$('stage').value==='1');
+ if((s===null||d===null)&&!(s>=180||d>=120)){t.title='等待輸入';t.body='請填入收縮壓及舒張壓，單位是 mmHg。';t.warning=false}
+ if((s>=180||d>=120)&&t.grade===-1&&t.title==='請確認輸入'){t.title='讀值極高，請確認安全與數值';t.body='若有急症請立即撥 119。無症狀時至少 1 分鐘後重測，若仍極高請立即聯絡醫療人員。'}
+ $('result').classList.toggle('warn',t.warning);
+ let extra='';
+ if(t.grade===2&&a>=30&&a<=79&&!c&&!dm&&!k&&num('risk')!==null&&num('risk')<7.5)extra='<p class="small">若病史尚未確認，請先和醫師核對。</p>';
+ $('output').innerHTML=(Number.isFinite(s)&&Number.isFinite(d)&&s>d&&d>0?'<div class="readout">'+s+' / '+d+' <small>mmHg</small></div>':'')+'<h3>'+t.title+'</h3><p>'+t.body+'</p>'+extra;
+ Array.from($('range').children).forEach((b,i)=>b.classList.toggle('sel',i===t.grade));
+}
+function changed(e){if(e&&['cvd','dm','ckd'].includes(e.target.id)&&e.target.checked)$('risk').value='';$('source').textContent='自訂情境';update()}
+$('inputs').addEventListener('input',changed);$('inputs').addEventListener('change',changed);
+$('inputs').onsubmit=e=>{e.preventDefault();update();$('result').focus();$('result').scrollIntoView({block:'start'})};
+$('reset').onclick=()=>{$('inputs').reset();changed();$('sbp').focus()};choose(0);loadCase(0);
+const quiz=[
+['Framingham 長期追蹤研究可以直接回答哪一個問題？',['哪種藥最能預防中風？','哪些因素和日後的心血管疾病有關？','所有人是否都應把高壓降到 120 以下？'],1,'追蹤世代能找出疾病風險的關聯。評估降壓治療的效益與傷害，還需要隨機對照試驗。'],
+['SHEP 中兩組的五年中風率分別是 8.2% 和 5.2%。每 1,000 人大約少幾人中風？',['3 人','30 人','360 人'],1,'絕對差為 3 個百分點，1,000 × 0.03 = 30。相對風險降低約 36%，兩者的分母不同。'],
+['依美國 2025 年指引，平均診間血壓 128/92 mmHg 的成人屬於哪一級？',['血壓偏高','第一期高血壓','第二期高血壓'],2,'舒張壓已達 90 mmHg，即使收縮壓低於 130，仍按較高的一級分類。'],
+['58 歲，糖尿病合併慢性腎臟病，確認平均血壓為 135/85 mmHg。接下來怎麼做？',['與醫師討論開始藥物治療，同時改善生活習慣','必須等十年風險達 7.5%','等到收縮壓超過 150 再處理'],0,'糖尿病或慢性腎臟病任一項就足以支持治療，不需再等風險分數。'],
+['45 歲，無高風險病史，十年風險 3%。改善生活習慣 4 個月後，平均血壓仍為 134/82 mmHg。新版指引怎麼建議？',['只要未達 140/90 就不用追蹤','繼續改善生活習慣，並與醫師討論開始用藥','自行服用家人的降壓藥'],1,'低風險成人已改善生活習慣 3–6 個月，若血壓仍達第一期門檻，2025 年指引建議開始藥物治療。']
+];
+let qi=0,score=0;
+function showQ(){
+ $('progress').textContent='第 '+(qi+1)+' 題 ／ 共 '+quiz.length+' 題';$('feedback').textContent='';$('advance').hidden=true;
+ const [q,opts,correct,why]=quiz[qi];$('question').textContent=q;$('options').replaceChildren();
+ opts.forEach((name,i)=>{let b=document.createElement('button');b.textContent='ABC'[i]+'　'+name;$('options').append(b);
+ b.onclick=()=>{if(b.disabled)return;const ok=i===correct;if(ok)score++;
+ Array.from($('options').children).forEach((btn,j)=>{btn.disabled=true;if(j===correct)btn.classList.add('right');else if(j===i)btn.classList.add('wrong')});
+ $('feedback').textContent=(ok?'答對了。':'正確答案為 '+('ABC'[correct])+'。')+why+(qi===quiz.length-1?'　本次答對 '+score+' / '+quiz.length+' 題。':'');
+ $('advance').textContent=qi===quiz.length-1?'再試一次':'下一題 →';$('advance').hidden=false;
+ };});
+}
+$('advance').onclick=()=>{if(++qi>=quiz.length){qi=0;score=0}showQ()};$('retry').onclick=()=>{score=qi=0;showQ()};showQ();
+const navs=Array.from(document.querySelectorAll('nav a'));
+function active(){let pos=-1;navs.forEach((a,i)=>{if($(a.hash.slice(1)).getBoundingClientRect().top<135)pos=i});if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-5)pos=navs.length-1;navs.forEach((a,i)=>a.classList.toggle('active',i===pos))}
+window.addEventListener('scroll',active,{passive:true});active();
+</script></body></html>
